@@ -1,0 +1,20 @@
+.cursor {
+  position: fixed;
+  width: 10px; height: 10px;
+  background: var(--cyan);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  box-shadow: var(--glow-c);
+  transition: width 0.15s, height 0.15s;
+}
+.cursor-trail {
+  position: fixed;
+  width: 28px; height: 28px;
+  border: 1px solid rgba(0,245,255,0.35);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+}

@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Vivesh Rajput — AIML Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<!-- Particle canvas -->
+<canvas id="particleCanvas"></canvas>
+
+<!-- Navigation -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <span class="logo-bracket">[</span>VK<span class="logo-bracket">]</span>
+  </div>
+  <div class="nav-links" id="navLinks">
+    <a href="#hero" class="nav-link active" data-section="hero">HOME</a>
+    <a href="#about" class="nav-link" data-section="about">ABOUT</a>
+    <a href="#skills" class="nav-link" data-section="skills">SKILLS</a>
+    <a href="#projects" class="nav-link" data-section="projects">PROJECTS</a>
+    <a href="#experience" class="nav-link" data-section="experience">EXPERIENCE</a>
+    <a href="#contact" class="nav-link" data-section="contact">CONTACT</a>
+    <a href="#chatbot" class="nav-link nav-ai" data-section="chatbot">AI CHAT</a>
+  </div>
+  <button class="voice-nav-btn" id="voiceNavBtn" title="Voice Navigation">
+    <span>🎤</span> VOICE
+  </button>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Voice command overlay -->
+<div class="voice-overlay" id="voiceOverlay">
+  <div class="voice-modal">
+    <div class="voice-ring">
+      <div class="voice-ring-inner"></div>
+    </div>
+    <p class="voice-status" id="voiceStatus">LISTENING...</p>
+    <p class="voice-hint">Say: "Go to projects", "Show skills", "Open chatbot"</p>
+    <button onclick="stopVoiceNav()" class="voice-stop-btn">STOP</button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════════════════ -->
+<section id="hero" class="section hero-section">
+  <div class="hero-content">
+    <div class="hero-tag">// AIML ENGINEER · FULL STACK DEV</div>
+    <h1 class="hero-name">
+      <span class="name-line">VIVESH</span>
+      <span class="name-line accent">RAJPUT</span>
+    </h1>
+    <div class="hero-typewriter">
+      <span class="tw-prefix">&gt; </span>
+      <span id="typewriterText"></span>
+      <span class="tw-cursor">█</span>
+    </div>
+    <p class="hero-bio">
+      3rd year B.E. AIML student at Starex University building AI-powered products,
+      full-stack apps, and intelligent systems that actually work.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">VIEW PROJECTS</a>
+      <a href="#chatbot" class="btn-secondary">TALK TO MY AI</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">9+</span><span class="stat-label">PROJECTS</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">4+</span><span class="stat-label">MONTHS EXP</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">2027</span><span class="stat-label">GRAD YEAR</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="avatar-container">
+      <div class="avatar-ring ring1"></div>
+      <div class="avatar-ring ring2"></div>
+      <div class="avatar-ring ring3"></div>
+      <div class="avatar-core">
+        <span>VK</span>
+      </div>
+      <div class="orbit-dot od1"></div>
+      <div class="orbit-dot od2"></div>
+      <div class="orbit-dot od3"></div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     ABOUT SECTION
+═══════════════════════════════════════════════════ -->
+<section id="about" class="section about-section">
+  <div class="section-header">
+    <span class="section-num">01</span>
+    <h2 class="section-title">ABOUT<span class="accent">.</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-text">
+      <p class="about-intro">Hey, I'm Vivesh — an AIML developer who loves building things that sit at the intersection of intelligence and usability.</p>
+      <p>Currently in my 3rd year at <span class="highlight">Starex University, Polaris School of Technology</span> in Gurugram. My specialization is Artificial Intelligence & Machine Learning, but I don't stop there — I build full-stack products, design data pipelines, and ship real features.</p>
+      <p>I did my internship at <span class="highlight">Aquarian Immigration Services</span> as a Jr. Full Stack Developer, where I built production React components and REST APIs used by real clients.</p>
+      <p>When I'm not coding, I'm exploring new AI tools, contributing to projects, and figuring out how to make machines smarter.</p>
+      <div class="about-tags">
+        <span class="tag">Machine Learning</span>
+        <span class="tag">Full Stack</span>
+        <span class="tag">Python</span>
+        <span class="tag">React</span>
+        <span class="tag">Data Science</span>
+        <span class="tag">Open to Internship</span>
+      </div>
+    </div>
+    <div class="about-card-grid">
+      <div class="info-card">
+        <div class="ic-icon">🎓</div>
+        <div class="ic-label">EDUCATION</div>
+        <div class="ic-value">B.E. CS (AIML)</div>
+        <div class="ic-sub">Starex University · 2023–2027</div>
+      </div>
+      <div class="info-card">
+        <div class="ic-icon">📍</div>
+        <div class="ic-label">LOCATION</div>
+        <div class="ic-value">Gurugram</div>
+        <div class="ic-sub">Haryana, India</div>
+      </div>
+      <div class="info-card">
+        <div class="ic-icon">🏆</div>
+        <div class="ic-label">CERTIFICATE</div>
+        <div class="ic-value">Google Gen AI</div>
+        <div class="ic-sub">Generative AI Certificate</div>
+      </div>
+      <div class="info-card">
+        <div class="ic-icon">🚀</div>
+        <div class="ic-label">STATUS</div>
+        <div class="ic-value">Available</div>
+        <div class="ic-sub">Open to Internships</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     SKILLS SECTION — AI Skill Graph
+═══════════════════════════════════════════════════ -->
+<section id="skills" class="section skills-section">
+  <div class="section-header">
+    <span class="section-num">02</span>
+    <h2 class="section-title">SKILLS<span class="accent">.</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <p class="section-desc">Interactive skill graph — hover any node to explore connections</p>
+  <canvas id="skillGraph" width="900" height="480"></canvas>
+  <div class="skill-tooltip" id="skillTooltip"></div>
+  <div class="skills-bars">
+    <div class="skill-category">
+      <div class="sc-title">LANGUAGES & FRAMEWORKS</div>
+      <div class="skill-bar-wrap"><span>Python</span><div class="sbar"><div class="sbar-fill" style="width:90%" data-w="90"></div></div><span>90%</span></div>
+      <div class="skill-bar-wrap"><span>JavaScript</span><div class="sbar"><div class="sbar-fill" style="width:75%" data-w="75"></div></div><span>75%</span></div>
+      <div class="skill-bar-wrap"><span>React.js</span><div class="sbar"><div class="sbar-fill" style="width:78%" data-w="78"></div></div><span>78%</span></div>
+      <div class="skill-bar-wrap"><span>Django / FastAPI</span><div class="sbar"><div class="sbar-fill" style="width:82%" data-w="82"></div></div><span>82%</span></div>
+    </div>
+    <div class="skill-category">
+      <div class="sc-title">AI / ML / DATA</div>
+      <div class="skill-bar-wrap"><span>Pandas / NumPy</span><div class="sbar"><div class="sbar-fill" style="width:88%" data-w="88"></div></div><span>88%</span></div>
+      <div class="skill-bar-wrap"><span>Scikit-learn</span><div class="sbar"><div class="sbar-fill" style="width:72%" data-w="72"></div></div><span>72%</span></div>
+      <div class="skill-bar-wrap"><span>NLP / LLM APIs</span><div class="sbar"><div class="sbar-fill" style="width:80%" data-w="80"></div></div><span>80%</span></div>
+      <div class="skill-bar-wrap"><span>Power BI</span><div class="sbar"><div class="sbar-fill" style="width:70%" data-w="70"></div></div><span>70%</span></div>
+    </div>
+    <div class="skill-category">
+      <div class="sc-title">DATABASES & TOOLS</div>
+      <div class="skill-bar-wrap"><span>PostgreSQL / MySQL</span><div class="sbar"><div class="sbar-fill" style="width:80%" data-w="80"></div></div><span>80%</span></div>
+      <div class="skill-bar-wrap"><span>MongoDB</span><div class="sbar"><div class="sbar-fill" style="width:72%" data-w="72"></div></div><span>72%</span></div>
+      <div class="skill-bar-wrap"><span>Git / GitHub</span><div class="sbar"><div class="sbar-fill" style="width:88%" data-w="88"></div></div><span>88%</span></div>
+      <div class="skill-bar-wrap"><span>Docker</span><div class="sbar"><div class="sbar-fill" style="width:60%" data-w="60"></div></div><span>60%</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     PROJECTS SECTION
+═══════════════════════════════════════════════════ -->
+<section id="projects" class="section projects-section">
+  <div class="section-header">
+    <span class="section-num">03</span>
+    <h2 class="section-title">PROJECTS<span class="accent">.</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="project-filters">
+    <button class="pf-btn active" data-filter="all">ALL</button>
+    <button class="pf-btn" data-filter="ai">AI/ML</button>
+    <button class="pf-btn" data-filter="fullstack">FULL STACK</button>
+    <button class="pf-btn" data-filter="data">DATA</button>
+  </div>
+  <div class="projects-grid" id="projectsGrid">
+
+    <div class="project-card" data-tags="ai fullstack">
+      <div class="pc-header">
+        <div class="pc-num">01</div>
+        <div class="pc-badges"><span class="badge badge-ai">AI</span><span class="badge badge-fs">FULL STACK</span></div>
+      </div>
+      <h3 class="pc-title">NEoWallet</h3>
+      <p class="pc-desc">Next-gen digital wallet application with secure authentication, real-time balance tracking, and seamless payment flows. Built with React.js frontend and Python/FastAPI backend.</p>
+      <div class="pc-stack">
+        <span>React.js</span><span>FastAPI</span><span>Python</span><span>PostgreSQL</span>
+      </div>
+      <div class="pc-links">
+        <a href="https://github.com/Vivesh2911" target="_blank" class="pc-link">↗ GitHub</a>
+      </div>
+      <div class="pc-glow"></div>
+    </div>
+
+    <div class="project-card featured" data-tags="ai">
+      <div class="pc-header">
+        <div class="pc-num">02</div>
+        <div class="pc-badges"><span class="badge badge-ai">AI</span><span class="badge badge-hot">FEATURED</span></div>
+      </div>
+      <h3 class="pc-title">SpecForge</h3>
+      <p class="pc-desc">AI-powered technical specification generator. Feed it a project idea — it auto-generates full technical docs, architecture specs, and implementation plans using Grok API.</p>
+      <div class="pc-stack">
+        <span>Python</span><span>Grok API</span><span>FastAPI</span><span>React</span>
+      </div>
+      <div class="pc-links">
+        <a href="https://github.com/Vivesh2911" target="_blank" class="pc-link">↗ GitHub</a>
+      </div>
+      <div class="pc-glow"></div>
+    </div>
+
+    <div class="project-card" data-tags="ai fullstack">
+      <div class="pc-header">
+        <div class="pc-num">03</div>
+        <div class="pc-badges"><span class="badge badge-ai">AI</span><span class="badge badge-fs">SECURITY</span></div>
+      </div>
+      <h3 class="pc-title">Enkrypt</h3>
+      <p class="pc-desc">Cryptography & encryption toolkit built in Python. Implements multiple encryption algorithms, secure hashing, and data protection workflows with a clean interface.</p>
+      <div class="pc-stack">
+        <span>Python</span><span>Cryptography</span><span>Hashing</span>
+      </div>
+      <div class="pc-links">
+        <a href="https://github.com/Vivesh2911" target="_blank" class="pc-link">↗ GitHub</a>
+      </div>
+      <div class="pc-glow"></div>
+    </div>
+
+    <div class="project-card" data-tags="ai data">
+      <div class="pc-header">
+        <div class="pc-num">04</div>
+        <div class="pc-badges"><span class="badge badge-ai">ML</span><span class="badge badge-data">DATA</span></div>
+      </div>
+      <h3 class="pc-title">Movie Recommendation System</h3>
+      <p class="pc-desc">Content-based recommendation engine using cosine similarity on TMDB 5000 dataset. Matches movies by genres, cast, keywords, and overview embeddings.</p>
+      <div class="pc-stack">
+        <span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>NLP</span>
+      </div>
+      <div class="pc-links">
+        <a href="https://github.com/Vivesh2911" target="_blank" class="pc-link">↗ GitHub</a>
+      </div>
+      <div class="pc-glow"></div>
+    </div>
+
+    <div class="project-card" data-tags="ai fullstack">
+      <div class="pc-header">
+        <div class="pc-num">05</div>
+        <div class="pc-badges"><span class="badge badge-ai">NLP</span><span class="badge badge-fs">FULL STACK</span></div>
+      </div>
+      <h3 class="pc-title">Emotion Reflection Tool</h3>
+      <p class="pc-desc">Web-based NLP emotion analyzer that detects joy, sadness, anger, fear, and surprise from text. Provides personalized feedback and emotional trend visualizations.</p>
+      <div class="pc-stack">
+        <span>React</span><span>TypeScript</span><span>Python</span><span>FastAPI</span>
+      </div>
+      <div class="pc-links">
+        <a href="https://github.com/Vivesh2911" target="_blank" class="pc-link">↗ GitHub</a>
+      </div>
+      <div class="pc-glow"></div>
+    </div>
+
+    <div class="project-card" data-tags="fullstack data">
+      <div class="pc-header">
+        <div class="pc-num">06</div>
+        <div class="pc-badges"><span class="badge badge-fs">FULL STACK</span><span class="badge badge-data">DATA</span></div>
+      </div>
+      <h3 class="pc-title">Library Management System</h3>
+      <p class="pc-desc">Full-stack system with role-based access for Admins and Students. Handles book issues, fines, search & filtering, real-time book status, and automated workflows.</p>
+      <div class="pc-stack">
+        <span>Django</span><span>PostgreSQL</span><span>Tailwind</span><span>Python</span>
+      </div>
+      <div class="pc-links">
+        <a href="https://github.com/Vivesh2911" target="_blank" class="pc-link">↗ GitHub</a>
+      </div>
+      <div class="pc-glow"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     EXPERIENCE SECTION
+═══════════════════════════════════════════════════ -->
+<section id="experience" class="section experience-section">
+  <div class="section-header">
+    <span class="section-num">04</span>
+    <h2 class="section-title">EXPERIENCE<span class="accent">.</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-header">
+          <div>
+            <h3 class="tl-role">Jr. Full Stack Developer Intern</h3>
+            <p class="tl-company">Aquarian Immigration Services · Gurugram</p>
+          </div>
+          <span class="tl-date">Oct 2024 – Jan 2025</span>
+        </div>
+        <ul class="tl-points">
+          <li>Built React.js form handling module with real-time validation and automated email notifications on submission</li>
+          <li>Developed scalable REST APIs using JavaScript and React framework with clean component architecture</li>
+          <li>Implemented Celery for asynchronous task management, improving system scalability</li>
+          <li>Managed database migrations and built analytics dashboards for business insights</li>
+        </ul>
+        <div class="tl-stack">
+          <span>React.js</span><span>JavaScript</span><span>REST APIs</span><span>Celery</span><span>PostgreSQL</span>
+        </div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="tl-dot tl-dot-edu"></div>
+      <div class="tl-content">
+        <div class="tl-header">
+          <div>
+            <h3 class="tl-role">B.E. Computer Science — AIML</h3>
+            <p class="tl-company">Starex University, Polaris School of Technology</p>
+          </div>
+          <span class="tl-date">Aug 2023 – Present</span>
+        </div>
+        <ul class="tl-points">
+          <li>Specialization in Artificial Intelligence & Machine Learning</li>
+          <li>Building real-world projects spanning full-stack, AI/ML, data science, and security</li>
+          <li>Earned Google Generative AI Certificate alongside coursework</li>
+        </ul>
+        <div class="tl-stack">
+          <span>AIML</span><span>Python</span><span>Deep Learning</span><span>Google Gen AI ✓</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     JD FIT SCORE SECTION
+═══════════════════════════════════════════════════ -->
+<section id="jdscore" class="section jd-section">
+  <div class="section-header">
+    <span class="section-num">05</span>
+    <h2 class="section-title">JD FIT SCORE<span class="accent">.</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <p class="section-desc">Paste any job description — AI scores how well Vivesh matches it instantly</p>
+  <div class="jd-container">
+    <div class="jd-input-area">
+      <div class="jd-label">// PASTE JOB DESCRIPTION BELOW</div>
+      <textarea id="jdInput" class="jd-textarea" placeholder="Paste the job description here...&#10;&#10;Example: We are looking for a Python developer with experience in machine learning, REST APIs, and React..."></textarea>
+      <button class="jd-btn" onclick="analyzeJD()">
+        <span id="jdBtnText">ANALYZE FIT →</span>
+      </button>
+    </div>
+    <div class="jd-result" id="jdResult" style="display:none">
+      <div class="jd-score-ring">
+        <svg viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(0,245,255,0.1)" stroke-width="8"/>
+          <circle cx="60" cy="60" r="52" fill="none" stroke="url(#scoreGrad)" stroke-width="8"
+            stroke-dasharray="327" stroke-dashoffset="327" id="scoreCircle"
+            stroke-linecap="round" transform="rotate(-90 60 60)"/>
+          <defs>
+            <linearGradient id="scoreGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#00f5ff"/>
+              <stop offset="100%" stop-color="#00ff88"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="jd-score-text">
+          <span id="scoreNum">0</span>
+          <span class="score-pct">%</span>
+        </div>
+      </div>
+      <div class="jd-analysis" id="jdAnalysis"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     AI CHATBOT SECTION
+═══════════════════════════════════════════════════ -->
+<section id="chatbot" class="section chatbot-section">
+  <div class="section-header">
+    <span class="section-num">06</span>
+    <h2 class="section-title">AI CHAT<span class="accent">.</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <p class="section-desc">Powered by Groq + Llama 3.3 — ask me anything about Vivesh</p>
+  <div class="chat-container">
+    <div class="chat-window" id="chatWindow">
+      <div class="msg ai">
+        <div class="avatar ai">AI</div>
+        <div>
+          <div class="msg-meta">VIVESH.AI · ONLINE</div>
+          <div class="bubble">Hey! I'm Vivesh's AI assistant 🤖 Ask me about his projects like <strong>NEoWallet, SpecForge, or Enkrypt</strong>, his skills, internship experience, or how to hire him. What would you like to know?</div>
+        </div>
+      </div>
+    </div>
+    <div class="chat-quick-qs">
+      <button class="cqq" onclick="quickAsk('What are his top projects?')">Top Projects</button>
+      <button class="cqq" onclick="quickAsk('What is his tech stack?')">Tech Stack</button>
+      <button class="cqq" onclick="quickAsk('Is he open to internships?')">Availability</button>
+      <button class="cqq" onclick="quickAsk('Why should I hire Vivesh?')">Why Vivesh?</button>
+      <button class="cqq" onclick="quickAsk('Tell me about SpecForge project')">SpecForge</button>
+      <button class="cqq" onclick="quickAsk('How can I contact him?')">Contact</button>
+    </div>
+    <div class="chat-input-row">
+      <span class="prompt-sym">&gt;_</span>
+      <input type="text" id="chatInput" class="chat-inp" placeholder="Ask anything about Vivesh..."
+        onkeydown="if(event.key==='Enter') sendChat()"/>
+      <button class="chat-voice-btn" id="chatVoiceBtn" onclick="toggleChatVoice()" title="Voice input">🎤</button>
+      <button class="chat-send-btn" id="chatSendBtn" onclick="sendChat()">SEND</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     CONTACT SECTION
+═══════════════════════════════════════════════════ -->
+<section id="contact" class="section contact-section">
+  <div class="section-header">
+    <span class="section-num">07</span>
+    <h2 class="section-title">CONTACT<span class="accent">.</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-text">
+      <h3 class="contact-heading">Let's build something together.</h3>
+      <p>Open to internship opportunities, freelance projects, and collaborations. If you have an interesting problem and need an AIML + full-stack developer — let's talk.</p>
+      <div class="contact-links">
+        <a href="mailto:vivesh2911@gmail.com" class="contact-link">
+          <span class="cl-icon">📧</span>
+          <div><span class="cl-label">EMAIL</span><span class="cl-val">vivesh2911@gmail.com</span></div>
+        </a>
+        <a href="tel:+919729457498" class="contact-link">
+          <span class="cl-icon">📞</span>
+          <div><span class="cl-label">PHONE</span><span class="cl-val">+91 9729457498</span></div>
+        </a>
+        <a href="https://www.linkedin.com/in/vivesh-rajput-408589290/" target="_blank" class="contact-link">
+          <span class="cl-icon">🔗</span>
+          <div><span class="cl-label">LINKEDIN</span><span class="cl-val">vivesh-rajput-408589290</span></div>
+        </a>
+        <a href="https://github.com/Vivesh2911" target="_blank" class="contact-link">
+          <span class="cl-icon">🐙</span>
+          <div><span class="cl-label">GITHUB</span><span class="cl-val">Vivesh2911</span></div>
+        </a>
+      </div>
+    </div>
+    <div class="contact-form-wrap">
+      <div class="cf-field">
+        <label class="cf-label">NAME</label>
+        <input type="text" class="cf-input" id="cfName" placeholder="Your name"/>
+      </div>
+      <div class="cf-field">
+        <label class="cf-label">EMAIL</label>
+        <input type="email" class="cf-input" id="cfEmail" placeholder="your@email.com"/>
+      </div>
+      <div class="cf-field">
+        <label class="cf-label">MESSAGE</label>
+        <textarea class="cf-input cf-textarea" id="cfMsg" placeholder="Tell me about the opportunity..."></textarea>
+      </div>
+      <button class="cf-submit" onclick="submitContact()">SEND MESSAGE →</button>
+      <p class="cf-note" id="cfNote"></p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="footer-logo">[VK]</span>
+    <span class="footer-copy">// VIVESH KUMAR RAJPUT · AIML DEVELOPER · 2025</span>
+    <span class="footer-made">BUILT WITH ♥ + AI</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

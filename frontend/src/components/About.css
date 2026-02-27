@@ -1,0 +1,22 @@
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.about-text p { margin-bottom: 16px; line-height: 1.8; font-size: 1rem; font-weight: 300; }
+.about-intro { font-size: 1.15rem !important; font-weight: 500 !important; color: #fff; }
+.hl { color: var(--cyan); font-weight: 600; }
+.about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.tag {
+  font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.06em;
+  padding: 5px 12px; border: 1px solid var(--border2); border-radius: 2px;
+  color: var(--cyan); background: rgba(0,245,255,0.03); transition: all 0.2s;
+}
+.tag:hover { border-color: var(--cyan); box-shadow: var(--glow-c); }
+.info-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.info-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 3px; padding: 18px 16px; transition: all 0.2s;
+}
+.info-card:hover { border-color: var(--cyan); box-shadow: var(--glow-c); }
+.ic-icon { font-size: 1.3rem; margin-bottom: 8px; }
+.ic-label { font-family: var(--font-mono); font-size: 0.58rem; color: var(--cyan); letter-spacing: 0.15em; margin-bottom: 4px; }
+.ic-val { font-family: var(--font-display); font-size: 0.85rem; font-weight: 700; color: #fff; }
+.ic-sub { font-size: 0.78rem; color: var(--text-dim); margin-top: 2px; }
+@media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; } }

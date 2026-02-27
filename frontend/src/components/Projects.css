@@ -1,0 +1,35 @@
+.proj-filters { display: flex; gap: 10px; margin-bottom: 32px; flex-wrap: wrap; }
+.pf-btn {
+  font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.12em;
+  background: transparent; border: 1px solid var(--border2);
+  color: var(--text-dim); padding: 7px 16px; border-radius: 2px; transition: all 0.2s;
+}
+.pf-btn:hover, .pf-btn.active { border-color: var(--cyan); color: var(--cyan); background: rgba(0,245,255,0.04); }
+.proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px,1fr)); gap: 18px; }
+.proj-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 4px;
+  padding: 22px; position: relative; overflow: hidden; transition: transform 0.3s, border-color 0.3s;
+  animation: fadeUp 0.4s ease-out;
+}
+.proj-card:hover { transform: translateY(-4px); border-color: var(--cyan); }
+.proj-card:hover .pc-glow { opacity: 1; }
+.proj-card.featured { border-color: rgba(255,0,255,0.25); }
+.proj-card.featured:hover { border-color: var(--magenta); }
+.pc-glow {
+  position: absolute; inset: 0; opacity: 0; transition: opacity 0.3s; pointer-events: none;
+  background: radial-gradient(ellipse at top left, rgba(0,245,255,0.04), transparent 60%);
+}
+.pc-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.pc-num { font-family: var(--font-mono); font-size: 0.62rem; color: var(--text-dim); }
+.pc-badges { display: flex; gap: 6px; }
+.badge { font-family: var(--font-mono); font-size: 0.56rem; padding: 3px 7px; border-radius: 2px; letter-spacing: 0.07em; }
+.b-ai  { background: rgba(0,245,255,0.08); color: var(--cyan); border: 1px solid rgba(0,245,255,0.2); }
+.b-fs  { background: rgba(255,0,255,0.07); color: var(--magenta); border: 1px solid rgba(255,0,255,0.2); }
+.b-hot { background: rgba(255,238,0,0.07); color: var(--yellow); border: 1px solid rgba(255,238,0,0.2); }
+.b-data{ background: rgba(0,255,136,0.07); color: var(--green); border: 1px solid rgba(0,255,136,0.2); }
+.pc-title { font-family: var(--font-display); font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 9px; letter-spacing: 0.04em; }
+.pc-desc { font-size: 0.87rem; line-height: 1.65; color: var(--text); margin-bottom: 13px; font-weight: 300; }
+.pc-stack { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px; }
+.pc-stack span { font-family: var(--font-mono); font-size: 0.6rem; padding: 3px 8px; background: rgba(0,245,255,0.04); border: 1px solid var(--border2); border-radius: 2px; color: var(--text-dim); }
+.pc-link { font-family: var(--font-mono); font-size: 0.68rem; color: var(--cyan); text-decoration: none; transition: text-shadow 0.2s; }
+.pc-link:hover { text-shadow: var(--glow-c); }
